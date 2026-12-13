@@ -1,0 +1,18 @@
+[project]
+name = "mc-video-factory"
+version = "0.1.0"
+description = "账本视频工厂 MCP —— Minecraft 实测类短视频生产系统（文案过审/脚手架/口诀库/工艺速查/体检清单）"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["mcp>=1.2.0"]
+
+[project.scripts]
+mc-video-factory = "mc_video_factory.server:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
